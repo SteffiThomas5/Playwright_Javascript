@@ -1,0 +1,26 @@
+Install Node js
+===========================================================
+
+Install VS Code
+-- Install Plugins (Material Icon Theme and Code Runner) and Restart the application
+-- Execute these commands in terminal
+    node -v (for node version)
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser (gives permission)
+    npm -v (node package manager version)
+    node init -y (creates package.json)
+=============================================================
+
+Update package.json
+ "type" : "module"  (module uses ECMAScript6; commonjs - older version) 
+
+=============================================================
+
+Write .js programme
+    cd folder_name  (navigate to your folder)    
+    node program_name  (to execute the js program in terminal)
+
+=============================================================
+
+
+
+
